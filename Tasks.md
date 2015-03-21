@@ -17,6 +17,16 @@ Used the following downloads (extracted to C:\stm32_toolchain):
 * openocd-0.8.0.7z
 * Coreutils-090604.zip
 
+Used the following Eclipse new project settings to setup project for Discovery board with STM32F100RB:
+* setup for STM32F100RB with the following characteristics:
+* value line
+* medium density
+* 128 KB flash
+* 8 KB 
+* 8 MHz external oscillator
+
+Also set project to contain blink program by default.
+
 Used the following external tools configuration in Eclipse for uploading code via STlink (v1) built into discovery board:
 >     -f ../scripts/interface/stlink-v1.cfg
 >     -f ../scripts/target/stm32f1x_stlink.cfg
