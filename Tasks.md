@@ -2,3 +2,24 @@
 ### Week March 19
 * Setup Eclipse and Toolchain. cdt-8.6.0 Luna from https://eclipse.org/cdt/downloads.php
 * Settle on Discovery Board for prototyping
+
+### Update March 21
+Settled on Discovery board for prototyping:
+* [info](http://www.mouser.com/ds/2/389/CD00277245-492652.pdf)
+* [purchase](http://www.mouser.com/ProductDetail/STMicroelectronics/STM32VLDISCOVERY/?qs=%2fha2pyFaduhaBkXK1Mdg6fhEJiV7Ccn%252bKCIXsndyxtCvXUoERNPLZw%3d%3d)
+
+Successfully setup Eclipse cdt-8.6.0 Luna on Windows 7 x64 with toolchain, code upload, and debugging using [this tutorial](https://www.youtube.com/watch?v=kjvqySyNw20).
+
+Used the following downloads (extracted to C:\stm32_toolchain):
+* eclipse-cpp-luna-SR2-win32.zip
+* ilg.gnuarmeclipse.repository-2.6.1-201502281154.zip
+* gcc-arm-none-eabi-4_9-141220-win.7z
+* openocd-0.8.0.7z
+* Coreutils-090604.zip
+
+Used the following external tools configuration in Eclipse for uploading code via STlink (v1) built into discovery board:
+>     -f ../scripts/interface/stlink-v1.cfg
+>     -f ../scripts/target/stm32f1x_stlink.cfg
+>     -c "init; reset halt"
+>     -c "flash write_image erase test_project.elf"
+>     -c "reset run; shutdown"
