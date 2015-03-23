@@ -33,3 +33,18 @@ Used the following external tools configuration in Eclipse for uploading code vi
 >     -c "init; reset halt"
 >     -c "flash write_image erase test_project.elf"
 >     -c "reset run; shutdown"
+
+### Update March 22
+Successfully built using Linaro toolchain.
+
+This has linux, mac, and windows installation archives:
+* linux:   https://launchpad.net/gcc-arm-embedded/4.9/4.9-2015-q1-update/+download/gcc-arm-none-eabi-4_9-2015q1-20150306-linux.tar.bz2
+* windows: https://launchpad.net/gcc-arm-embedded/4.9/4.9-2015-q1-update/+download/gcc-arm-none-eabi-4_9-2015q1-20150306-win32.zip
+* mac:     https://launchpad.net/gcc-arm-embedded/4.9/4.9-2015-q1-update/+download/gcc-arm-none-eabi-4_9-2015q1-20150306-mac.tar.bz2
+
+To setup new toolchain:
+
+1. Extract the archive to desired directory.
+
+2. Setup Eclipse to reference the new toolchain **bin** directory path by navigating to **Window > Preferences > C/C++ > Build > Global Tools Paths > Toolchain folder**.
+Note the default toolchain selected in the drop down menu is **GNU Tools for ARM Embedded Processors**.
