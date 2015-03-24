@@ -35,7 +35,7 @@ Used the following external tools configuration in Eclipse for uploading code vi
 >     -c "reset run; shutdown"
 
 ### Update March 22
-Successfully built using Linaro toolchain.
+Successfully built on Windows 7 x64 using Linaro toolchain.
 
 This has linux, mac, and windows installation archives:
 * linux:   https://launchpad.net/gcc-arm-embedded/4.9/4.9-2015-q1-update/+download/gcc-arm-none-eabi-4_9-2015q1-20150306-linux.tar.bz2
@@ -48,3 +48,40 @@ To setup new toolchain:
 
 2. Setup Eclipse to reference the new toolchain **bin** directory path by navigating to **Window > Preferences > C/C++ > Build > Global Tools Paths > Toolchain folder**.
 Note the default toolchain selected in the drop down menu is **GNU Tools for ARM Embedded Processors**.
+
+### Update March 23
+Successfully built on Linux Mint 17 using Linaro toolchain (download link above).
+
+Successfully setup OpenOCD to talk to stlink v1 on ST discovery board.
+
+Installed stlink using the following commands:
+
+> sudo apt-get install autoconf automake libusb-1.0-0-dev
+
+> cd ~/Documents/programming/stm32_toolchain
+
+> ./autogen.sh
+
+> ./configure
+
+> make
+
+> sudo install -s -m 775 st-util /usr/bin/st-util
+
+> sudo install -m 644 49-stlinkv1.rules /etc/udev/rules.d/49-stlinkv1.rules
+
+> sudo udevadm control --reload-rules
+
+> st-util -1 -p 1234
+
+Installed OpenOCD:
+
+> - Extracted linux archive to ~/Documents/programming/stm32_toolchain/openocd-0.8.0
+
+> cd ~/Documents/programming/stm32_toolchain/openocd-0.8.0
+
+> ./configure
+
+> make
+
+> ./openocd -s ~/Documents/programming/stm32_toolchain/openocd-0.8.0/tcl -f ../tcl/interface/stlink-v1.cfg -f ../tcl/target/stm32f1x_stlink.cfg -c "init; reset halt"
