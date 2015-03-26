@@ -1,4 +1,12 @@
 # Tasks
+
+
+### Update March 26
+* PK & MN buy discovery board & wifi module.
+* JG Look into powering proto board.
+
+###  Out of order from here down.  Please re-order me.
+
 ### Week March 19
 * Setup Eclipse and Toolchain. cdt-8.6.0 Luna from https://eclipse.org/cdt/downloads.php
 * Settle on Discovery Board for prototyping
@@ -85,3 +93,5 @@ Installed OpenOCD:
 > make
 
 > ./openocd -s ~/Documents/programming/stm32_toolchain/openocd-0.8.0/tcl -f ../tcl/interface/stlink-v1.cfg -f ../tcl/target/stm32f1x_stlink.cfg -c "init; reset halt"
+
+
