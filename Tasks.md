@@ -4,7 +4,7 @@
 ### Update March 30
 The 3.3V rail on the ST discovery board should be more than capable to supply current for the ESP-01 wifi module. This 3.3V rail pin is marked 3V3 and is on pin 3 of header P1 of the discovery board. The linear regulator is capable of supplying a maximum of 950mA and the wifi module should not be using more than 240mA. To connect the wifi module to the discovery board, this is probably easiest to do using female to female jumper wires and directly connect between the ST discovery board male headers and the ESP-01 wifi module male headers.
 
-### Week March 26
+## Week March 26
 * PK & MN buy discovery board & wifi module.
 * JG Look into powering proto board.
 
@@ -94,7 +94,7 @@ Used the following external tools configuration in Eclipse for uploading code vi
 >     -c "reset run; shutdown"
 
 
-### Week March 19
+## Week March 19
 * Setup Eclipse and Toolchain. cdt-8.6.0 Luna from https://eclipse.org/cdt/downloads.php
 * Settle on Discovery Board for prototyping
 
