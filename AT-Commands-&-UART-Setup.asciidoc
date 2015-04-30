@@ -1,0 +1,14 @@
+Notes
+Baud:  9600
+All AT cmds must be terminated with '/r/n' - <^C-M><^C-J>
+Picocom can map \r to \r\n.  omap stands for output mapping.
+Picocom cmd:  picocom -b 9600 --omap crcrlf /dev/ttyUSB0
+
+Basic cmds to set up a server:
+see:  https://github.com/espressif/esp8266_at/wiki
+AT+CWMODE=2
+AT+CWSAP="esp_123","1234567890",5,3 
+AT+CIPMUX=1
+AT+CIPSERVER=1
+
+
