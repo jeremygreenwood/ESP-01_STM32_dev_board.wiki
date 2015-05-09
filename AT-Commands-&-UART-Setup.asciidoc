@@ -11,4 +11,14 @@ AT+CWSAP="esp_123","1234567890",5,3
 AT+CIPMUX=1
 AT+CIPSERVER=1
 
-
+# Commands List
+### Basic AT   
+|Instruction|Description|Type    |Response|Parameter|
+| --------- | --------- | ------ | ------ | ---- |
+|AT         |Test AT startup|Execute|OK||
+|AT+RST     |Restart module|Execute|OK||
+|AT+GMR     |View version info|Execute|number (8bytes) OK||
+|AT+GSLP=time |Enter deep sleep mode|Set|time OK|time: ms, the time to sleep|
+|ATE0       |Disable echo|Set|OK||
+|ATE1       |Enable echo|Set|OK||
+NB: Hardware has to support deep-sleep wake up (XPD_DCDC connects to EXT_RSTB with 0R).
