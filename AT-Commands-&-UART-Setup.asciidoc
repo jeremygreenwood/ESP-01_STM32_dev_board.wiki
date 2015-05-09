@@ -22,3 +22,5 @@ AT+CIPSERVER=1
 |ATE0       |Disable echo|Set|OK||
 |ATE1       |Enable echo|Set|OK||
 NB: Hardware has to support deep-sleep wake up (XPD_DCDC connects to EXT_RSTB with 0R).
+
+### More to come, figure out why table doesn't work.
