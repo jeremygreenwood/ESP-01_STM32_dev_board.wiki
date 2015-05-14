@@ -5,7 +5,7 @@ The goal here is to have fun collaborating on a hardware/software project.
 ### Main objectives
 * Gain experience with low-level programming, cross-compiling, etc.
 * Familiarize with ESP wifi module.
-* Implement simple http server to provide data to clients requesting data.
+* Implement simple http server to perform data I/O with wifi clients.
 
 ### Milestone 1
 Create a wifi thermometer using STM32 discovery board.
