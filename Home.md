@@ -1,6 +1,11 @@
 # Overview
 Welcome to the ESP-01_STM32_dev_board wiki!
-The goal here is to have fun collaborating on a HW project.
+The goal here is to have fun collaborating on a hardware/software project.
+
+### Main objectives
+* Gain experience with low-level programming, cross-compiling, etc.
+* Familiarize with ESP wifi module.
+* Implement simple http server to provide data to clients requesting data.
 
 ### Milestone 1
 Create a wifi thermometer using STM32 discovery board.
