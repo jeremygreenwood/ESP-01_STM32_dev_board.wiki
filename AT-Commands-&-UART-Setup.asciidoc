@@ -4,8 +4,15 @@ All AT cmds must be terminated with '/r/n' - <^C-M><^C-J>
 Picocom can map \r to \r\n.  omap stands for output mapping.
 Picocom cmd:  picocom -b 9600 --omap crcrlf /dev/ttyUSB0
 
+Command to change baud rate (this setting is persistent after module reset):
+AT+CIOBAUD=115200
+
 Basic cmds to set up a server:
-see:  https://github.com/espressif/esp8266_at/wiki
+For AT command reference, use the following links:
+* https://github.com/espressif/esp8266_at/wiki
+* http://uzebox.org/wiki/index.php?title=ESP8266_AT_Commands
+* https://room-15.github.io/blog/2015/03/26/esp8266-at-command-reference/
+* http://www.pridopia.co.uk/pi-doc/ESP8266ATCommandsSet.pdf
 AT+CWMODE=2
 AT+CWSAP="esp_123","1234567890",5,3 
 AT+CIPMUX=1
