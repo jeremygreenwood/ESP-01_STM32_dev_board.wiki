@@ -23,4 +23,12 @@ AT+CIPSERVER=1
 |ATE1       |Enable echo|Set|OK||
 NB: Hardware has to support deep-sleep wake up (XPD_DCDC connects to EXT_RSTB with 0R).
 
+# Sending a Setup File Using Windows cmd.exe
+_For this example, the UART is connected to COM4 and setup.txt contains the desired AT setup commands (including proper line endings)._
+
+. Set the baud rate: mode COM4 BAUD=115200 PARITY=n DATA=8
+
+. Send the file:     type setup.txt > COM4
+
 ### More to come, figure out why table doesn't work.
+
