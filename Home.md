@@ -27,3 +27,4 @@ The web page sent will be a static HTML page and include the temperature value d
 * http://www.esp8266.com/
 * https://github.com/nodemcu/nodemcu-firmware & http://www.nodemcu.com/index_cn.html
 * http://www.electrodragon.com/w/Wi07c
+* https://github.com/esp8266/Arduino  (This looks really interesting. Even if you don't want to use Arduino, it will get a build environment up and running relatively painlessly.)
