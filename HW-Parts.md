@@ -6,6 +6,8 @@
 * MCU: [STM32F100RBT6B](http://components.arrow.com/part/detail/48579820S8555781N4048?region=na&utm_source=FindChips&utm_medium=buyNowBNL)
 * Processor Info: [DataSheet](http://www.st.com/web/en/resource/technical/document/datasheet/CD00251732.pdf)
 
-###  Temperature sensor candidates:
+###  Temperature Sensor Candidates:
 Analog:
 * LMT70: [link](http://www.digikey.com/product-detail/en/LMT70YFQT/296-42088-6-ND/5252865)
+
+  NOTE: Look at the datasheet and verify we want to use this sensor- if so lets create a breakout PCB to test this with a breadboard.
