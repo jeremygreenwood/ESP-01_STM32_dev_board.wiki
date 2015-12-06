@@ -1,6 +1,11 @@
 # Tasks
 
 
+### Update 12-5-2015
+Created breakout board for LMT70 temperature sensor and ordered.
+
+![LMT70 breakout board](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/d77dfd6badc518a5497d6e3419dd2dfe.png)
+
 ### Update March 30
 The 3.3V rail on the ST discovery board should be more than capable to supply current for the ESP-01 wifi module. This 3.3V rail pin is marked 3V3 and is on pin 3 of header P1 of the discovery board. The linear regulator is capable of supplying a maximum of 950mA and the wifi module should not be using more than 240mA. To connect the wifi module to the discovery board, this is probably easiest to do using female to female jumper wires and directly connect between the ST discovery board male headers and the ESP-01 wifi module male headers.
 
