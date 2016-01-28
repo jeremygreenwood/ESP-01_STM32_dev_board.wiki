@@ -1,3 +1,5 @@
+Note: Development of this project is not active. The project direction has changed and a new repository is located at [esp8266_prototyping](https://github.com/jeremygreenwood/esp8266_prototyping)
+
 # Overview
 Welcome to the ESP-01_STM32_dev_board wiki!
 The goal here is to have fun collaborating on a hardware/software project.
